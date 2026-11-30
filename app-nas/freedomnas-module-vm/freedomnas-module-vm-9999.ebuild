@@ -3,7 +3,7 @@
 
 EAPI=8
 
-DESCRIPTION="FreedomNAS virtual machines: libvirt with QEMU/KVM on ZFS volumes"
+DESCRIPTION="FreedomNAS virtual machines: QEMU with KVM on ZFS volumes"
 HOMEPAGE="https://github.com/FreedomNAS/freedomnas-vm"
 
 if [[ ${PV} == 9999 ]]; then
@@ -25,10 +25,9 @@ SLOT="0"
 RDEPEND="
 	>=app-nas/freedomnas-core-0.9.13
 	>=app-nas/freedomnas-webui-0.9.13
-	app-emulation/qemu
-	app-emulation/libvirt
-	sys-firmware/edk2-bin
-	net-dns/dnsmasq
+	app-emulation/qemu[qemu_softmmu_targets_x86_64]
+	sys-firmware/edk2-bin[qemu_softmmu_targets_x86_64]
+	dev-lang/python
 "
 
 src_install() {
