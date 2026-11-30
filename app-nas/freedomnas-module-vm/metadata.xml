@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="project">
+		<email>dev@freedomnas.io</email>
+		<name>FreedomNAS Team</name>
+	</maintainer>
+	<longdescription lang="en">
+		A FreedomNAS community module for virtual machines: it sets up the
+		hypervisor on a data pool from the WebUI, keeps each machine's disks
+		on ZFS volumes and shows its console in the browser.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">FreedomNAS/freedomnas-vm</remote-id>
+	</upstream>
+</pkgmetadata>
