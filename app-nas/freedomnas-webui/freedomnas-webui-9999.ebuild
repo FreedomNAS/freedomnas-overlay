@@ -47,7 +47,7 @@ WEBUI_DIR="/usr/lib/freedomnas/webui"
 
 src_install() {
 	insinto "${WEBUI_DIR}"
-	doins -r api frontend websocket
+	doins -r api cli frontend websocket
 
 	local version=${PV}
 	if [[ ${PV} == 9999 ]]; then
@@ -63,6 +63,10 @@ src_install() {
 	dodir "${WEBUI_DIR}/bin"
 	dosym ../../profiles/assets/firstboot.sh "${WEBUI_DIR}/bin/firstboot.sh"
 	dosym ../../profiles/assets/supervisor.sh "${WEBUI_DIR}/bin/supervisor.sh"
+	exeinto "${WEBUI_DIR}/bin"
+	doexe bin/fnas-cli
+	python_fix_shebang "${ED}${WEBUI_DIR}/bin/fnas-cli"
+	dosym -r "${WEBUI_DIR}/bin/fnas-cli" /usr/bin/fnas-cli
 
 	if use cron; then
 		insinto /etc/cron.d
