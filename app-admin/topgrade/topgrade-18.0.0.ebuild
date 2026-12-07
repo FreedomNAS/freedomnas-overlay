@@ -7,15 +7,13 @@ RUST_MIN_VER="1.88.0"
 CRATES="
 	addr2line@0.27.1
 	adler2@2.0.1
-	ahash@0.8.12
 	aho-corasick@1.1.5
-	android_system_properties@0.1.6
 	annotate-snippets@0.12.18
-	anstream@1.0.0
-	anstyle-parse@1.0.0
-	anstyle-query@1.1.5
-	anstyle-wincon@3.0.11
-	anstyle@1.0.14
+	anstream@1.0.1
+	anstyle-parse@1.0.1
+	anstyle-query@1.1.6
+	anstyle-wincon@3.0.12
+	anstyle@1.0.15
 	arc-swap@1.9.5
 	arraydeque@0.5.1
 	async-broadcast@0.7.2
@@ -23,10 +21,10 @@ CRATES="
 	async-executor@1.14.1
 	async-io@2.6.0
 	async-lock@3.5.0
-	async-process@2.5.0
+	async-process@2.6.0
 	async-recursion@1.2.0
-	async-signal@0.2.14
-	async-task@4.7.1
+	async-signal@0.2.15
+	async-task@4.8.0
 	async-trait@0.1.92
 	atomic-waker@1.1.2
 	autocfg@1.5.1
@@ -34,62 +32,56 @@ CRATES="
 	aws-lc-sys@0.47.0
 	backtrace@0.3.77
 	base62@2.2.6
-	base64@0.22.1
 	base64@0.23.1
-	base64ct@1.8.3
 	bitflags@1.3.2
 	bitflags@2.13.2
-	block-buffer@0.10.4
+	block-buffer@0.12.1
 	block2@0.6.2
 	blocking@1.7.0
-	bstr@1.13.1
+	bstr@1.14.0
 	bumpalo@3.20.4
-	byteorder@1.5.0
-	bytes@1.12.1
-	cc@1.11.2
+	byteorder@1.5.1
+	bytes@1.12.2
+	cc@1.13.0
 	cfg-if@1.0.5
 	cfg_aliases@0.2.2
 	chacha20@0.10.2
-	chrono@0.4.45
 	clap-cargo@0.19.1
-	clap@4.6.7
-	clap_builder@4.6.7
-	clap_complete@4.6.11
-	clap_derive@4.6.7
-	clap_lex@1.1.1
-	clap_mangen@0.3.3
+	clap@4.6.10
+	clap_builder@4.6.10
+	clap_complete@4.6.12
+	clap_derive@4.6.9
+	clap_lex@1.1.2
+	clap_mangen@0.3.4
 	cmake@0.1.58
 	color-eyre@0.6.5
 	color-spantrace@0.3.0
-	colorchoice@1.0.5
+	colorchoice@1.0.6
 	combine@4.6.9
 	concurrent-queue@2.5.0
-	console@0.16.6
-	const-oid@0.9.6
-	const-random-macro@0.1.16
-	const-random@0.1.18
-	constant_time_eq@0.6.1
-	cookie@0.18.2
+	console@0.16.7
+	const-random-macro@0.1.18
+	const-random@0.1.20
+	constant_time_eq@0.6.2
+	cookie@0.18.3
 	cookie_store@0.22.1
 	core-foundation-sys@0.8.7
 	core-foundation@0.10.1
 	core-foundation@0.9.4
 	core_detect@1.0.0
-	cpufeatures@0.2.17
 	cpufeatures@0.3.1
-	crc32fast@1.5.5
+	crc32fast@1.5.6
 	crossbeam-deque@0.8.8
 	crossbeam-epoch@0.9.21
 	crossbeam-utils@0.8.23
 	crossterm@0.29.0
 	crossterm_winapi@0.9.1
 	crunchy@0.2.4
-	crypto-common@0.1.7
+	crypto-common@0.2.2
 	curve25519-dalek-derive@0.1.1
-	curve25519-dalek@4.1.3
-	der@0.7.10
+	curve25519-dalek@5.1.0
 	deranged@0.5.9
-	digest@0.10.7
+	digest@0.11.3
 	dirs-sys@0.5.0
 	dirs@6.0.0
 	dispatch2@0.3.1
@@ -97,8 +89,8 @@ CRATES="
 	dlv-list@0.5.2
 	document-features@0.2.12
 	dunce@1.0.5
-	ed25519-dalek@2.2.0
-	ed25519@2.2.3
+	ed25519-dalek@3.0.0
+	ed25519@3.0.0
 	edit@0.1.5
 	either@1.19.0
 	encode_unicode@1.0.0
@@ -114,50 +106,48 @@ CRATES="
 	event-listener@5.4.2
 	eyre@0.6.14
 	fastrand@2.5.0
-	fiat-crypto@0.2.9
+	fiat-crypto@0.3.0
 	filedescriptor@0.8.3
-	filetime@0.2.29
-	find-msvc-tools@0.1.15
+	filetime@0.2.30
+	find-msvc-tools@0.1.17
 	flate2@1.1.11
 	fnv@1.0.7
-	form_urlencoded@1.2.2
+	foldhash@0.2.0
+	form_urlencoded@1.2.3
 	freedesktop-desktop-entry@0.8.4
 	fs_extra@1.3.0
 	futures-channel@0.3.34
 	futures-core@0.3.34
 	futures-executor@0.3.34
 	futures-io@0.3.34
-	futures-lite@2.6.1
+	futures-lite@2.7.0
 	futures-macro@0.3.34
 	futures-sink@0.3.34
 	futures-task@0.3.34
 	futures-util@0.3.34
 	futures@0.3.34
-	generic-array@0.14.7
 	getrandom@0.2.17
-	getrandom@0.3.4
 	getrandom@0.4.3
 	gimli@0.34.0
 	glob@0.3.4
-	globset@0.4.21
+	globset@0.4.22
 	globwalk@0.8.1
-	granit-parser@0.0.7
-	h2@0.4.20
+	granit-parser@1.3.0
+	h2@0.4.21
 	hashbrown@0.14.5
-	hashbrown@0.17.1
+	hashbrown@0.17.2
 	heck@0.5.0
 	hermit-abi@0.5.3
 	hex@0.4.3
 	home@0.5.12
 	http-body-util@0.1.5
 	http-body@1.1.0
-	http@1.5.0
+	http@1.6.0
 	httparse@1.10.1
+	hybrid-array@0.4.15
 	hyper-rustls@0.27.10
 	hyper-util@0.1.21
-	hyper@1.12.0
-	iana-time-zone-haiku@0.1.2
-	iana-time-zone@0.1.65
+	hyper@1.13.0
 	icu_collections@2.4.0
 	icu_locale_core@2.4.0
 	icu_normalizer@2.4.0
@@ -167,17 +157,22 @@ CRATES="
 	icu_provider@2.4.0
 	idna@1.1.0
 	idna_adapter@1.2.2
-	ignore@0.4.34
+	ignore@0.4.35
 	indenter@0.3.4
 	indexmap@2.14.2
 	indicatif@0.18.6
-	ipnet@2.12.2
+	ipnet@2.12.3
 	is_elevated@0.1.2
 	is_terminal_polyfill@1.70.2
 	itertools@0.11.0
 	itertools@0.15.0
 	itoa@1.0.19
-	jetbrains-toolbox-updater@6.0.1
+	jetbrains-toolbox-updater@7.0.0
+	jiff-core@1.1.0
+	jiff-static@1.1.0
+	jiff-tzdb-platform@1.0.0
+	jiff-tzdb@1.0.0
+	jiff@1.1.0
 	jni-macros@0.22.4
 	jni-sys-macros@0.4.1
 	jni-sys@0.4.1
@@ -190,7 +185,7 @@ CRATES="
 	linux-raw-sys@0.12.1
 	linux-raw-sys@0.4.15
 	litemap@0.8.3
-	litrs@1.0.1
+	litrs@1.1.0
 	lock_api@0.4.14
 	log@0.4.35
 	lru-slab@0.1.3
@@ -198,7 +193,7 @@ CRATES="
 	manyhow-macros@0.11.4
 	manyhow@0.11.4
 	matchers@0.2.0
-	memchr@2.8.3
+	memchr@2.8.4
 	memoffset@0.9.1
 	merge2@0.3.2
 	merge2_derive@0.3.1
@@ -209,7 +204,7 @@ CRATES="
 	nix@0.32.0
 	nohash-hasher@0.2.0
 	normpath@1.5.2
-	notify-rust@4.17.0
+	notify-rust@4.19.0
 	ntapi@0.4.3
 	nu-ansi-term@0.50.3
 	num-conv@0.2.2
@@ -226,18 +221,19 @@ CRATES="
 	option-ext@0.2.0
 	ordered-multimap@0.7.3
 	ordered-stream@0.2.0
-	owo-colors@4.4.0
+	owo-colors@4.4.2
 	parking@2.2.1
 	parking_lot@0.12.5
 	parking_lot_core@0.9.12
 	parse-changelog@0.6.18
 	parselnk@0.1.1
+	pem@4.0.0
 	percent-encoding@2.3.2
-	pin-project-lite@0.2.17
+	pin-project-lite@0.2.19
 	piper@0.2.5
-	pkcs8@0.10.2
 	pkg-config@0.3.34
-	polling@3.11.0
+	polling@3.12.0
+	portable-atomic-util@0.2.8
 	portable-atomic@1.15.0
 	potential_utf@0.1.6
 	powerfmt@0.2.1
@@ -248,27 +244,25 @@ CRATES="
 	quinn-udp@0.5.16
 	quinn@0.11.12
 	quote@1.0.47
-	r-efi@5.3.0
 	r-efi@6.0.0
 	rand@0.10.4
 	rand_core@0.10.1
-	rand_core@0.6.4
-	rand_pcg@0.10.2
+	rand_pcg@0.10.3
 	redox_syscall@0.5.18
 	redox_users@0.5.3
-	regex-automata@0.4.18
+	regex-automata@0.4.19
 	regex-split@0.1.0
-	regex-syntax@0.8.11
-	regex@1.13.1
+	regex-syntax@0.8.12
+	regex@1.13.2
 	reqwest@0.13.5
 	ring@0.17.14
 	roff@1.1.1
-	rust-i18n-macro@4.2.1
-	rust-i18n-support@4.2.1
-	rust-i18n@4.2.1
+	rust-i18n-macro@4.2.4
+	rust-i18n-support@4.2.4
+	rust-i18n@4.2.4
 	rust-ini@0.21.3
 	rustc-demangle@0.1.28
-	rustc-hash@2.1.3
+	rustc-hash@2.1.4
 	rustc_version@0.4.1
 	rustix@0.38.44
 	rustix@1.1.6
@@ -277,7 +271,7 @@ CRATES="
 	rustls-platform-verifier-android@0.2.0
 	rustls-platform-verifier@0.7.1
 	rustls-webpki@0.103.17
-	rustls@0.23.46
+	rustls@0.23.48
 	rustversion@1.0.23
 	same-file@1.0.6
 	schannel@0.1.30
@@ -285,9 +279,9 @@ CRATES="
 	security-framework-sys@2.17.0
 	security-framework@3.7.0
 	self-replace@1.5.1
-	self_update@1.3.3
+	self_update@1.3.4
 	semver@1.0.28
-	serde-saphyr@0.0.29
+	serde-saphyr@1.3.0
 	serde@1.0.229
 	serde_core@1.0.229
 	serde_derive@1.0.229
@@ -295,23 +289,22 @@ CRATES="
 	serde_repr@0.1.21
 	serde_spanned@0.6.9
 	serde_spanned@1.1.3
-	sha2@0.10.9
+	sha2@0.11.3
 	sharded-slab@0.1.7
 	shell-words@1.1.1
 	shellexpand@3.1.2
 	shlex@2.0.1
 	signal-hook-mio@0.2.5
-	signal-hook-registry@1.4.8
+	signal-hook-registry@1.4.9
 	signal-hook@0.3.18
-	signature@2.2.0
+	signature@3.0.0
 	simd-adler32@0.3.10
 	simd_cesu8@1.2.0
 	simdutf8@0.1.5
 	siphasher@1.0.4
 	slab@0.4.12
-	smallvec@1.15.2
+	smallvec@1.16.6
 	socket2@0.6.5
-	spki@0.7.3
 	stable_deref_trait@1.2.1
 	strsim@0.11.1
 	strum@0.28.0
@@ -319,15 +312,15 @@ CRATES="
 	subtle@2.6.1
 	syn@2.0.119
 	syn@3.0.10
-	sync_wrapper@1.0.2
+	sync_wrapper@1.0.3
 	synstructure@0.14.0
 	sys-locale@0.3.2
-	sysinfo@0.38.4
+	sysinfo@0.40.5
 	system-configuration-sys@0.6.0
 	system-configuration@0.7.0
 	system_shutdown@4.1.0
 	tar@0.4.46
-	tauri-winrt-notification@0.7.3
+	tauri-winrt-notification@0.8.1
 	tempfile@3.27.0
 	thiserror-impl@1.0.69
 	thiserror-impl@2.0.21
@@ -344,12 +337,12 @@ CRATES="
 	tokio-util@0.7.20
 	tokio@1.54.1
 	toml@0.8.23
-	toml@1.2.1+spec-1.1.0
+	toml@1.2.3+spec-1.1.0
 	toml_datetime@0.6.11
 	toml_datetime@1.1.3+spec-1.1.0
 	toml_edit@0.22.27
-	toml_edit@0.25.19+spec-1.1.0
-	toml_parser@1.1.5+spec-1.1.0
+	toml_edit@0.25.21+spec-1.1.0
+	toml_parser@1.1.7+spec-1.1.0
 	toml_write@0.1.2
 	toml_writer@1.2.0+spec-1.1.0
 	tower-http@0.6.11
@@ -372,21 +365,20 @@ CRATES="
 	unicode-width@0.2.3
 	unit-prefix@0.5.2
 	untrusted@0.9.0
-	ureq-proto@0.7.1
-	ureq@3.5.2
-	url@2.5.8
+	ureq-proto@0.7.2
+	ureq@3.6.0
+	url@2.5.9
 	urlencoding@2.1.3
 	utf8-zero@0.8.1
 	utf8_iter@1.1.0
 	utf8parse@0.2.2
 	utf_types@1.0.0
-	uuid@1.26.1
+	uuid@1.29.3
 	valuable@0.1.1
 	version_check@0.9.5
-	walkdir@2.5.0
+	walkdir@2.5.1
 	want@0.3.2
 	wasi@0.11.1+wasi-snapshot-preview1
-	wasip2@1.0.4+wasi-0.2.12
 	wasm-bindgen-futures@0.4.80
 	wasm-bindgen-macro-support@0.2.130
 	wasm-bindgen-macro@0.2.130
@@ -397,38 +389,44 @@ CRATES="
 	webpki-root-certs@1.0.12
 	webpki-roots@1.0.12
 	which@4.4.2
-	which@8.0.6
+	which@8.0.7
 	widestring@0.4.3
 	wildmatch@2.7.0
 	winapi-i686-pc-windows-gnu@0.4.0
 	winapi-util@0.1.11
 	winapi-x86_64-pc-windows-gnu@0.4.0
 	winapi@0.3.9
-	windows-collections@0.2.0
+	windows-collections@0.101.0
 	windows-collections@0.3.2
-	windows-core@0.61.2
+	windows-core@0.101.0
 	windows-core@0.62.2
-	windows-future@0.2.1
+	windows-future@0.101.0
 	windows-future@0.3.2
+	windows-implement@0.101.0
 	windows-implement@0.60.2
+	windows-interface@0.101.0
 	windows-interface@0.59.3
-	windows-link@0.1.3
+	windows-link@0.101.0
 	windows-link@0.2.1
-	windows-numerics@0.2.0
+	windows-numerics@0.101.0
 	windows-numerics@0.3.1
+	windows-reference@0.101.0
+	windows-registry@0.101.0
 	windows-registry@0.6.1
-	windows-result@0.3.4
+	windows-result@0.101.0
 	windows-result@0.4.1
-	windows-strings@0.4.2
+	windows-strings@0.101.0
 	windows-strings@0.5.1
+	windows-sys@0.101.0
 	windows-sys@0.52.0
 	windows-sys@0.59.0
 	windows-sys@0.61.2
 	windows-targets@0.52.6
-	windows-threading@0.1.0
+	windows-threading@0.101.0
 	windows-threading@0.2.1
+	windows-time@0.101.0
 	windows-version@0.1.7
-	windows@0.61.3
+	windows@0.101.0
 	windows@0.62.2
 	windows_aarch64_gnullvm@0.52.6
 	windows_aarch64_msvc@0.52.6
@@ -440,30 +438,31 @@ CRATES="
 	windows_x86_64_msvc@0.52.6
 	winnow@0.7.15
 	winnow@1.0.5
-	wit-bindgen@0.57.1
 	writeable@0.6.4
 	xattr@1.7.0
 	xdg@3.0.0
 	yoke-derive@0.8.4
 	yoke@0.8.4
 	zbus@5.19.0
+	zbus@6.6.0
 	zbus_macros@5.19.0
+	zbus_macros@6.6.0
 	zbus_names@4.3.5
-	zcheapstr@1.2.0
-	zerocopy-derive@0.8.63
-	zerocopy@0.8.63
+	zbus_utils@6.2.0
+	zcheapstr@1.4.0
 	zerofrom-derive@0.1.8
 	zerofrom@0.1.8
-	zeroize@1.9.1
+	zeroize@1.9.2
 	zeroize_derive@1.5.0
 	zerotrie@0.2.5
 	zerovec-derive@0.11.7
 	zerovec@0.11.9
-	zip@9.6.0
-	zipsign-api@0.2.2
-	zlib-rs@0.6.8
+	zip@9.9.0
+	zipsign-api@0.3.0
+	zlib-rs@0.6.9
 	zmij@1.0.23
 	zopfli@0.8.4
+	zruntime@0.2.4
 	zvariant@5.15.1
 	zvariant_derive@5.15.1
 	zvariant_utils@4.2.0
