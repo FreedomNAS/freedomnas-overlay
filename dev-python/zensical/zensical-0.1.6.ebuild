@@ -215,7 +215,7 @@ CRATES="
 	phf_macros@0.12.1
 	phf_shared@0.12.1
 	pico-args@0.5.0
-	pin-project-lite@0.2.18
+	pin-project-lite@0.2.19
 	png@0.18.1
 	polycool@0.4.0
 	portable-atomic-util@0.2.8
@@ -264,7 +264,7 @@ CRATES="
 	serde@1.0.229
 	serde_core@1.0.229
 	serde_derive@1.0.229
-	serde_json@1.0.154
+	serde_json@1.0.157
 	sha1_smol@1.0.1
 	sha2@0.10.9
 	sharded-slab@0.1.7
@@ -435,7 +435,7 @@ RDEPEND="
 	>=dev-python/pymdown-extensions-11.0[${PYTHON_USEDEP}]
 	>=dev-python/pyyaml-6.0.2[${PYTHON_USEDEP}]
 	>=dev-python/tomli-2.4.0[${PYTHON_USEDEP}]
-	~dev-python/zensical-ui-0.0.44[${PYTHON_USEDEP}]
+	~dev-python/zensical-ui-0.0.45[${PYTHON_USEDEP}]
 "
 
 QA_FLAGS_IGNORED="usr/lib/python3.*/site-packages/zensical/zensical.*\.so"
