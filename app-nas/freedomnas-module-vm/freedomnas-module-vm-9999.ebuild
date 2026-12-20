@@ -3,6 +3,10 @@
 
 EAPI=8
 
+PYTHON_COMPAT=( python3_{12..15} )
+
+inherit python-single-r1
+
 DESCRIPTION="FreedomNAS virtual machines: QEMU with KVM on ZFS volumes"
 HOMEPAGE="https://github.com/FreedomNAS/freedomnas-vm"
 
@@ -18,16 +22,18 @@ fi
 
 LICENSE="MPL-2.0"
 SLOT="0"
+REQUIRED_USE="${PYTHON_REQUIRED_USE}"
 
 # A community module: freedomnas-core loads it from /usr/lib/freedomnas/modules
 # and merges its profile fragment from /usr/lib/freedomnas/profiles.
-# It brings the hypervisor its Gentoo profile sets up.
+# It brings the hypervisor its Gentoo profile sets up, and the Python
+# interpreter its freedomnas-qemu-vm script calls to talk QMP.
 RDEPEND="
 	>=app-nas/freedomnas-core-0.9.13
 	>=app-nas/freedomnas-webui-0.9.13
 	app-emulation/qemu[qemu_softmmu_targets_x86_64]
 	sys-firmware/edk2-bin[qemu_softmmu_targets_x86_64(+)]
-	dev-lang/python
+	${PYTHON_DEPS}
 "
 
 src_install() {
