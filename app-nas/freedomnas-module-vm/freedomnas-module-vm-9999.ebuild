@@ -26,7 +26,7 @@ RDEPEND="
 	>=app-nas/freedomnas-core-0.9.13
 	>=app-nas/freedomnas-webui-0.9.13
 	app-emulation/qemu[qemu_softmmu_targets_x86_64]
-	sys-firmware/edk2-bin[qemu_softmmu_targets_x86_64]
+	sys-firmware/edk2-bin[qemu_softmmu_targets_x86_64(+)]
 	dev-lang/python
 "
 
