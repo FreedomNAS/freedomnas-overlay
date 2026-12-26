@@ -5,8 +5,8 @@
 	"app-nas/freedomnas-webui": {"type": "release", "repo": "FreedomNAS/freedomnas-webui"},
 	"app-nas/freedomnas-installer": {"type": "release", "repo": "FreedomNAS/freedomnas-installer"},
 	"app-nas/freedomnas-docs": {"type": "release", "repo": "FreedomNAS/freedomnas-docs"},
-	"app-nas/freedomnas-module-containers": {"type": "release", "repo": "FreedomNAS/freedomnas-containers"},
-	"app-nas/freedomnas-module-proxy": {"type": "release", "repo": "FreedomNAS/freedomnas-proxy"},
+	"app-nas/freedomnas-module-containers": {"type": "release", "repo": "FreedomNAS/freedomnas-containers", "allow": ["RedundantVersion"]},
+	"app-nas/freedomnas-module-proxy": {"type": "release", "repo": "FreedomNAS/freedomnas-proxy", "allow": ["RedundantVersion"]},
 	"app-admin/topgrade": {
 		"type": "github-release",
 		"repo": "topgrade-rs/topgrade",

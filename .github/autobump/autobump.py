@@ -6,7 +6,7 @@ Keep the overlay's ebuilds on their upstream's newest version, as
 packages.json describes it for each package.
 
 - "release" packages (the FreedomNAS components and modules) follow the
-  vX.Y.Z tags of their Codeberg repository: a new tag gets a copy of the
+  vX.Y.Z tags of their GitHub repository: a new tag gets a copy of the
   9999 ebuild, and the newest "keep" releases (default 2) stay.
 - Every other package gets a copy of its newest ebuild at the new version,
   and only the newest "keep" (default 1) stays.
